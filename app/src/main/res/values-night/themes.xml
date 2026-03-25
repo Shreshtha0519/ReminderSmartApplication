@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.SmartReminderApp" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">#9C8FD4</item>
+        <item name="colorPrimaryDark">#7B6BBF</item>
+        <item name="colorAccent">#D0C8F0</item>
+        <item name="android:windowBackground">#F5F0FF</item>
+        <item name="android:statusBarColor">#7B6BBF</item>
+    </style>
+</resources>
